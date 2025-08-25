@@ -1,0 +1,250 @@
+/* ==== GENERAL PAGE ==== */
+body {
+  font-family: Arial, sans-serif;
+  background: rgb(9, 20, 57); /* dark background makes neon pop */
+  color: whitesmoke;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+main {
+  position: relative;
+  bottom: 120px;
+}
+
+/* ==== TITLE ==== */
+.title p {
+  font-size: 70px;
+  font-family: 'Orbitron', sans-serif;
+  padding-left: 25px;
+  color: rgb(206, 62, 86);
+  text-shadow: 
+    0 0 5px azure,
+    0 0 10px azure,
+    0 0 20px azure;
+}
+/* / ==== Pics ==== / */
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 10px 35px; /* space for icons */
+  border: 1px solid #0ff;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #0ff;
+  font-size: 1rem;
+}
+
+.email-icon,
+.lock-icon {
+  position: absolute;
+  left: 10px;
+  fill: #0ff; /* neon cyan */
+  pointer-events: none;
+  opacity: 1;
+  transition: opacity 0.2s ease;
+  filter: drop-shadow(0 0 4px #0ff);
+}
+
+.toggle-eye {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  fill: #0ff;
+  transition: 0.3s ease;
+  filter: drop-shadow(0 0 4px #0ff);
+}
+.toggle-eye:hover {
+  fill: #fff;
+}
+
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding: 10px 35px; /* space for icons */
+  border: 1px solid #0ff;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #0ff;
+  font-size: 1rem;
+}
+
+.lock-icon {
+  position: absolute;
+  left: 10px;
+  fill: #0ff; /* neon color */
+  pointer-events: none;
+  opacity: 1;
+  transition: opacity 0.2s ease;
+  filter: drop-shadow(0 0 4px #0ff);
+}
+
+.toggle-eye {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  fill: #0ff;
+  transition: 0.3s ease;
+  filter: drop-shadow(0 0 4px #0ff);
+}
+.toggle-eye:hover {
+  fill: #fff;
+}
+
+/* ==== LOGIN FORM ==== */
+#login-form {
+  background: radial-gradient(circle at center,
+    rgba(0, 255, 255, 0.35) 0%,   
+    rgba(0, 255, 255, 0.1) 70%,   
+    rgba(0, 255, 255, 0.05) 100%  
+  );
+  padding: 25px 30px;
+  border-radius: 12px;
+  max-width: 350px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow:
+    0 0 5px #0ff,
+    0 0 15px #0ff,
+    0 0 30px #00f0ff,
+    0 0 60px #00aaff,
+    inset 0 0 10px #0ff,
+    inset 0 0 20px #00f0ff;
+  animation: pulse 3s infinite;
+}
+
+/* ==== INPUTS ==== */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #0ff;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #0ff;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  box-shadow:
+    0 0 5px #0ff,
+    0 0 10px #00f0ff,
+    0 0 20px #00aaff;
+}
+
+/* ==== BUTTON ==== */
+button {
+  padding: 12px;
+  border: 1px solid #0ff;
+  border-radius: 6px;
+  background: rgba(0, 255, 255, 0.15);
+  color: #0ff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: rgba(0, 255, 255, 0.25);
+  box-shadow:
+    0 0 5px #0ff,
+    0 0 15px #00f0ff,
+    0 0 25px #00aaff;
+}
+
+/* ==== ERROR ==== */
+.error {
+  color: #ff4444;
+  font-size: 0.85rem;
+  display: none;
+}
+
+/* ==== SUCCESS POPUP ==== */
+.success {
+  position: fixed;
+  top: 10%;
+  left: 51%;
+  transform: translate(-50%, -50%) scale(0.8);
+  background: rgba(0, 255, 150, 0.15);
+  color: #0f0;
+  border: 2px solid #0f0;
+  border-radius: 10px;
+  padding: 20px 30px;
+  text-align: center;
+  box-shadow: 0 0 15px #0f0, 0 0 30px #0f0;
+  font-size: 1.2rem;
+  font-family: 'Orbitron', sans-serif;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.success.show {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+  pointer-events: auto;
+}
+
+/* ==== LOGIN TITLE ==== */
+.glitchy {
+  font-family: 'Monoton', sans-serif;
+  font-size: 25px;
+  color: #fff;
+  text-transform: uppercase;
+  position: relative;
+  text-shadow:
+    0 0 5px #0ff,
+    0 0 10px #0ff,
+    0 0 20px #f0f,
+    0 0 30px #0ff;
+  animation: glowFlicker 2s infinite alternate;
+}
+
+/* ==== ANIMATIONS ==== */
+@keyframes glowFlicker {
+  0% { text-shadow: 0 0 5px #0ff, 0 0 15px #0ff, 0 0 30px #f0f; }
+  50% { text-shadow: 0 0 8px #f0f, 0 0 20px #0ff, 0 0 40px #f0f; }
+  100% { text-shadow: 0 0 5px #0ff, 0 0 15px #0ff, 0 0 30px #f0f; }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow:
+      0 0 5px #0ff,
+      0 0 15px #0ff,
+      0 0 30px #00f0ff,
+      0 0 60px #00aaff,
+      inset 0 0 10px #0ff,
+      inset 0 0 20px #00f0ff;
+  }
+  50% {
+    box-shadow:
+      0 0 10px #0ff,
+      0 0 25px #0ff,
+      0 0 50px #00f0ff,
+      0 0 80px #00aaff,
+      inset 0 0 15px #0ff,
+      inset 0 0 30px #00f0ff;
+  }
+}

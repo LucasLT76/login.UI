@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main>
+    <div class="title">
+      <p><b>PRINKEY</b></p>
+    </div>
+
+    <form id="login-form" novalidate>
+      <h1 class="glitchy">LOGIN</h1>
+
+    <!-- Email -->
+<div class="form-group email-group">
+  <label for="email">Email Address</label>
+  <div class="input-wrapper">
+    <!-- Envelope SVG -->
+    <svg class="email-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18">
+      <path fill="currentColor" d="M20 4H4c-1.1 0-2 .9-2 
+        2v12c0 1.1.9 2 2 2h16c1.1 0 
+        2-.9 2-2V6c0-1.1-.9-2-2-2zm0 
+        4l-8 5-8-5V6l8 5 8-5v2z"/>
+    </svg>
+
+    <input type="email" id="email" name="email" required>
+  </div>
+  <span class="error">Please enter a valid email</span>
+</div>
+      <!-- Password -->
+      <div class="form-group password-group">
+  <label for="password">Password</label>
+  <div class="password-wrapper">
+    <!-- Lock SVG -->
+    <svg class="lock-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18">
+      <path fill="currentColor" d="M12 17a2 2 0 100-4 2 2 0 000 4zm6-7h-1V7a5 5 0 00-10 0v3H6a2 2 0 00-2 2v9a2 2 0 
+      002 2h12a2 2 0 002-2v-9a2 2 0 00-2-2zM8 7a4 4 0 118 0v3H8V7z"/>
+    </svg>
+
+    <!-- Password input -->
+    <input type="password" id="password" name="password" required>
+
+    <!-- Eye SVG (toggle visibility) -->
+    <svg class="toggle-eye" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20">
+      <path fill="currentColor" d="M12 5c-7 0-11 7-11 7s4 7 11 7 11-7 11-7-4-7-11-7zm0 11a4 
+      4 0 110-8 4 4 0 010 8z"/>
+    </svg>
+  </div>
+  <span class="error">Password is required</span>
+</div>
+
+
+      <!-- Submit -->
+      <button type="submit">Log In</button>
+    </form>
+
+    <!-- Popup Success -->
+    <div class="success" role="alert" aria-live="polite">
+      <h2>Welcome Back!</h2>
+      <p>You have logged in successfully.</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
